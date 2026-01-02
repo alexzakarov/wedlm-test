@@ -1,0 +1,25 @@
+{
+  "active": true,
+  "spec": "001-inference-pipeline",
+  "state": "building",
+  "subtasks": {
+    "completed": 24,
+    "total": 25,
+    "in_progress": 1,
+    "failed": 0
+  },
+  "phase": {
+    "current": "Documentation & Verification",
+    "id": null,
+    "total": 5
+  },
+  "workers": {
+    "active": 0,
+    "max": 1
+  },
+  "session": {
+    "number": 20,
+    "started_at": "2026-01-02T14:03:49.123782"
+  },
+  "last_update": "2026-01-02T15:05:20.479251"
+}
